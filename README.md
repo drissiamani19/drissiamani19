@@ -2,7 +2,7 @@
 
 ### Hi, I’m Amani Drissi 👋
 
-I build AI tools that make answers easier to verify. My work focuses on document search, evidence checking, and finding patterns in customer feedback.
+AI Engineer | Generative AI • LLMs • RAG • AI Agents • NLP | Building intelligent applications with Python, FastAPI & Azure AI.
 
 <p>
   <img src="assets/python.svg" alt="Python" height="30">
