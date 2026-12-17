@@ -12,16 +12,3 @@ I build AI tools that make answers easier to verify. My work focuses on document
   <img src="assets/docker.svg" alt="Docker" height="30">
 </p>
 
-### Selected projects
-
-| Project | What it helps you do |
-| :--- | :--- |
-| **Evidence Check** | Check a claim against source documents and review the passages that support it. |
-| **Contradiction Finder** | Compare conflicting statements across documents before deciding which to trust. |
-| **Feedback Radar** | Group customer comments by topic and spot recurring problems. |
-
-### Currently exploring
-
-What should an AI assistant do when two sources disagree? I’m exploring how to combine retrieval-augmented generation (RAG) and AI agents to show both passages and explain what remains uncertain.
-
-**Open to AI Engineer roles in France**, especially in document intelligence and search.
